@@ -1,0 +1,25 @@
+/* Arrows */
+.slick-prev:before,
+.slick-next:before {
+  color: #9c9da0 !important; /* dark color */
+  font-size: 1.5rem !important;
+  opacity: 1 !important;
+}
+
+/* Optional: bigger clickable area */
+.slick-prev,
+.slick-next {
+  width: 2.5rem !important;
+  height: 2.5rem !important;
+  z-index: 10;
+}
+
+/* Dots */
+.slick-dots li button:before {
+  color: #111827 !important;
+  opacity: 1 !important;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #000 !important;
+}
