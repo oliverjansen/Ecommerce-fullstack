@@ -1,12 +1,28 @@
 import React from 'react'
 import Carousel from '../components/CarouselComponent';
 
+import { BodyLayout, HeaderLayout } from '../layouts/ContentLayout'
+import PcParts from '../components/PcParts';
 const Home = () => {
   return (
-    <div className=''>
-      <h1 className="text-2xl font-bold text-center">Sale!</h1>
-    <Carousel />
-  </div>
+    <>
+      <Carousel />
+      <BodyLayout>
+        <PcParts/>
+        <div>
+            image colage
+        </div>
+        <div>
+            shop deals
+        </div>
+        <div>
+            Trending
+        </div>
+        <div>
+            new Arrivals
+        </div>
+    </BodyLayout>
+    </>
   )
 }
 

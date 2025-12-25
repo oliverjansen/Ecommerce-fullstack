@@ -23,3 +23,32 @@
 .slick-dots li.slick-active button:before {
   color: #000 !important;
 }
+
+.carousel-wrapper {
+  position: relative;
+  height: 500px;
+}
+
+.slick-dots {
+  position: absolute !important;
+  bottom: 10px !important; 
+  width: 100% !important;
+}
+
+.slick-slider,
+.slick-list,
+.slick-track {
+  height: 100%;
+}
+
+.slick-slide > div {
+  height: 100%;
+}
+
+.slick-prev {
+  left: 0 !important;
+}
+
+.slick-next {
+  right: 0 !important;
+}

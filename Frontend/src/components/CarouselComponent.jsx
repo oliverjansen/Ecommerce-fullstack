@@ -4,13 +4,14 @@ import { Card, CardContent } from "./ui/card";
 import "slick-carousel/slick/slick.css"; 
 import "slick-carousel/slick/slick-theme.css";
 import "../css/carousel.css"
+import { HeaderLayout } from "../layouts/ContentLayout";
 const CarouselComponent = () => {
 
   const settings = {
     dots: true,
     infinite: true,
     speed: 500,
-    slidesToShow: 2, // number of cards visible
+    slidesToShow: 1, // number of cards visible
     slidesToScroll: 1,
     arrows: true,
     responsive: [
@@ -26,19 +27,24 @@ const CarouselComponent = () => {
   };
 
   return (
-    <div className="max-w-5xl mx-auto px-4 py-8">
-      <Slider {...settings}>
-        {Array.from({ length: 5 }).map((_, index) => (
-          <div key={index} className="px-2">
-            <Card>
-              <CardContent className="flex items-center justify-center h-48">
-                <span className="text-4xl font-bold">{index + 1}</span>
-              </CardContent>
-            </Card>
+    <HeaderLayout>
+        <div className="w-full h-[500px]">
+          <div className="w-full mx-auto h-full">
+            <Slider {...settings} className="h-full">
+              {Array.from({ length: 5 }).map((_, index) => (
+                <div key={index} className="h-full">
+                  <Card className="h-full mx-2">
+                    <CardContent className="flex items-center justify-center bg-green-500 h-full">
+                      <span className="text-4xl font-bold">{index + 1}</span>
+                    </CardContent>
+                  </Card>
+                </div>
+              ))}
+            </Slider>
           </div>
-        ))}
-      </Slider>
-    </div>
+        </div>
+    </HeaderLayout>
+
   );
 };
 

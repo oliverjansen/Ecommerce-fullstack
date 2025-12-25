@@ -4,11 +4,31 @@ import { Link } from "react-router";
 
 const Register = () => {
   return (
-    <div className="min-h-[calc(100vh-64px)] flex items-center justify-center">
+    <div className="min-h-[calc(100vh-128px)] flex items-center justify-center">
       <div className="grid gap-4 md:w-96 w-full p-6 border rounded-lg shadow-lg">
         <h2 className="text-2xl font-bold text-center">Register</h2>
           <TextField
             label="Email"
+            variant="outlined"
+            fullWidth
+          />
+           <TextField
+            label="First Name"
+            variant="outlined"
+            fullWidth
+          />
+          <TextField
+            label="Last Name"
+            variant="outlined"
+            fullWidth
+          />
+            <TextField
+            label="Address"
+            variant="outlined"
+            fullWidth
+          />
+           <TextField
+            label="Contact No."
             variant="outlined"
             fullWidth
           />

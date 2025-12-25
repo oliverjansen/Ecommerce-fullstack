@@ -11,13 +11,13 @@ export default function Item() {
       <CardMedia
         component="img"
         sx={{
-          maxWidth: 300,        // maximum width
+          maxWidth: "auto",      // maximum width
           maxHeight: 140,       // maximum height
           margin: "0 auto",     // center horizontally
           objectFit: "cover",   // cover the area without distortion
           display: "block",     // needed for horizontal centering
         }}
-        image={"/images/sample2.jpg"}
+        image={"/images/sample.jpg"}
         title="green iguana"
       />
       <CardContent>
@@ -30,8 +30,8 @@ export default function Item() {
         </Typography>
       </CardContent>
       <CardActions>
-        <Button size="small">Share</Button>
-        <Button size="small">Learn More</Button>
+        <Button size="small">Add to Cart</Button>
+        <Button size="small">Buy</Button>
       </CardActions>
     </Card>
   );

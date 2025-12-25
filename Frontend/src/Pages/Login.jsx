@@ -6,7 +6,7 @@ import { Link, NavLink } from "react-router";
 
 function Login() {
   return (
-    <div className="flex items-center justify-center min-h-[calc(100vh-64px)]">
+    <div className="flex items-center justify-center min-h-3/4 min-h-[calc(100vh-128px)]">
     <div className="grid gap-4 w-full max-w-sm p-6 border rounded-lg shadow-lg bg-white">
       <h2 className="text-2xl font-bold text-center">Login</h2>
   
